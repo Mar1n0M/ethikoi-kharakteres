@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="19">
+        <head>ΔΥΣΧΕΡΕΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ δυσχέρεια ἀθεραπευσία σώματος λύπης παρασκευαστική, ὁ δὲ δυσχερὴς τοιοῦτός τις, [2] οἷος λέπραν ἔχων καὶ ἀλφὸν καὶ τοὺς ὄνυχας μεγάλους περιπατεῖν καὶ φῆσαι ταῦτα εἶναι αὑτῷ συγγενικὰ ἀρρωστήματα· ἔχειν γὰρ αὐτὸν καὶ τὸν πατέρα καὶ τὸν πάππον, καὶ οὐκ εἶναι ῥᾴδιον αὐτῶν εἰς τὸ γένος ὑποβάλλεσθαι. [3] ἀμέλει δὲ δεινὸς καὶ ἕλκη ἔχειν ἐν τοῖς ἀντικνημίοις καὶ προσπταίσματα ἐν τοῖς δακτύλοις καὶ μὴ θεραπεῦσαι ἀλλ' ἐᾶσαι θηριωθῆναι· καὶ τὰς μασχάλας δὲ θηριώδεις καὶ δασείας ἔχειν ἄχρι ἐπὶ πολὺ τῶν πλευρῶν καὶ τοὺς ὀδόντας μέλανας καὶ ἐσθιομένους ὥστε δυσέντευκτος εἶναι καὶ ἀηδής. [4] καὶ τὰ τοιαῦτα· ἐσθίων ἀπομύττεσθαι· θύων ἅμ' ἀδαξᾶσθαι· προσλαλῶν ἀπορρίπτειν ἀπὸ τοῦ στόματος· ἅμα πιὼν προσερυγγάνειν. [5] ἐν ἀνίπτοις τοῖς στρώμασι μετὰ τῆς γυναικὸς [αὐτοῦ] κοιμᾶσθαι. [6] ἐλαίῳ σαπρῷ ἐν βαλανείῳ χρώμενος σφύζεσθαι. [7] καὶ χιτωνίσκον παχὺν καὶ ἱμάτιον σφόδρα λεπτὸν καὶ κηλίδων μεστὸν ἀναβαλλόμενος εἰς ἀγορὰν ἐξελθεῖν. [8] καὶ εἰς ὀρνιθοσκόπου τῆς μητρὸς ἐξελθούσης βλασφημῆσαι. [9] καὶ εὐχομένων καὶ σπενδόντων ἐκβαλεῖν τὸ ποτήριον καὶ γελάσαι ὡς τεράστιόν τι πεποιηκώς· [10] καὶ αὐλούμενος δὲ κροτῆσαι ταῖς χερσὶ μόνος τῶν ἄλλων καὶ συντερετίζειν καὶ ἐπιτιμᾶν τῇ αὐλητρίδι, τί οὕτω ταχὺ ἐπαύσατο· [11] καὶ ἀποπτύσαι δὲ βουλόμενος, ὑπὲρ τῆς τραπέζης προσπτύσαι τῷ οἰνοχόῳ.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Grossness is such neglect of one’s person as gives offence to others. The gross man is one who goes about with an eczema, or white eruption, or diseased nails, and says that these are congenital ailments; for his father had them, and his grandfather, too, and it would be hard to foist an outsider upon their family. He’s very apt to have sores on his shins and bruises on his toes, and to neglect these things so that they grow worse. His armpits are hairy like an animal’s for a long distance down his sides; his teeth are black and decayed. As he eats, he blows his nose with his fingers. As he talks, he drools, and has no sooner drunk wine than up it comes. After bathing he uses rancid oil to anoint himself; and when he goes to the market-place, he wears a thick tunic and a thin outer garment disfigured with spots of dirt. When his mother goes to consult the soothsayer, he utters words of evil omen; and when people pray and offer sacrifices to the gods he lets the goblet fall, laughing as though he had done something amusing. When there’s playing on the flute, he alone of the company claps his hands, singing an accompaniment and upbraiding the musician for stopping so soon. Often he tries to spit across the table,—only to miss the mark and hit the butler.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

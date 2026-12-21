@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="20">
+        <head>ΑΗΔΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ ἀηδία, ὡς ὅρῳ περιλαβεῖν, ἔντευξις λύπης ποιητικὴ ἄνευ βλάβης, ὁ δὲ ἀηδὴς τοιοῦτός τις, [2] οἷος ἐγείρειν ἄρτι καθεύδοντα εἰσελθών, ἵνα αὐτῷ λαλῇ. [3] καὶ ἀνάγεσθαι δὴ μέλλοντας κωλύειν. [4] καὶ προσελθόντων δεῖσθαι ἐπισχεῖν, ἕως ἂν περιπατήσῃ. [5] καὶ τὸ παιδίον τῆς τίτθης ἀφελόμενος, μασώμενος σιτίζειν αὐτὸς καὶ ὑποκορίζεσθαι ποππύζων καὶ πανουργημάτιον τοῦ πάππου καλῶν. [6] καὶ ἐσθίων δὲ ἅμα διηγεῖσθαι, ὡς ἐλλέβορον πιὼν ἄνω καὶ κάτω καθαρθείη καὶ ζωμοῦ τοῦ παρακειμένου ἐν τοῖς ὑποχωρήμασιν αὑτῷ μελαντέρα &lt;εἴη&gt; ἡ χολή. [7] καὶ ἐρωτῆσαι δὲ δεινὸς ἐναντίον τῶν οἰκείων· Εἴπ', ὦ μάμμη, ὅτ' ὤδινες καὶ ἔτικτές με, τίς ἡμέρα; [8] καὶ ὑπὲρ αὑτοῦ δὲ λέγειν, ὡς ἡδύς ἐστι καὶ &lt;ἀηδής&gt;, ἀμφότερα δὲ οὐκ ἔχοντα οὐ ῥᾴδιον ἄνθρωπον λαβεῖν, [9] καὶ ὅτι ψυχρὸν ὕδωρ ἐστὶ παρ' αὐτῷ λακκαῖον, καὶ ὡς κῆπος λάχανα πολλὰ ἔχων καὶ ἁπαλὰ [ὥστε εἶναι ψυχρὸν] καὶ μάγειρος εὖ τὸ ὄψον σκευάζων, καὶ ὅτι ἡ οἰκία αὐτοῦ πανδοκεῖόν ἐστι_μεστὴ γὰρ ἀεί_καὶ τοὺς φίλους αὐτοῦ εἶναι τὸν τετρημένον πίθον· εὖ ποιῶν γὰρ αὐτοὺς οὐ δύνασθαι ἐμπλῆσαι. [10] καὶ ξενίζων δὲ δεῖξαι τὸν παράσιτον αὐτοῦ ποῖός τίς ἐστι τῷ συνδειπνοῦντι· καὶ παρακαλῶν δὲ ἐπὶ τοῦ ποτηρίου εἰπεῖν, ὅτι τὸ τέρψον τοὺς παρόντας παρεσκεύασται, καὶ ὅτι αὐτήν, ἐὰν κελεύσωσιν, ὁ παῖς μέτεισι παρὰ τοῦ πορνοβοσκοῦ ἤδη, ὅπως πάντες ὑπ' αὐτῆς αὐλώμεθα καὶ εὐφραινώμεθα.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Disagreeableness we may define as a kind of conduct which is annoying, although it may not be injurious. The disagreeable man will go to a friend and wake him out of a sound sleep to have a talk with him. He detains passengers who are on the point of embarking; others who have come to see him he bids wait until he has taken his walk. He takes the baby from its nurse, chews its food for it and feeds it, dandles it on his knee while he cooes to it and calls it “Papa’s little rascal!” At table he tells the company how he once took hellebore and was physicked through and through, and how his bile was blacker than the soup on the table. And he asks before the family: “I say, mammy, what day was it when you were confined and I was born?” He says he has cool cistern water at his house and a garden full of tender vegetables; that his cook is a perfect chef, and that his house is a regular hotel, for it is always full of company, and his guests are like leaky sieves,—do the best he can, it is impossible to fill them. When he gives a dinner he exhibits his jester and shows him off before the company. To enliven his guests over their cups, he says that further pleasures have been arranged for them.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

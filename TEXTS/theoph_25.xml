@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="25">
+        <head>ΔΕΙΛΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἀμέλει δὲ ἡ δειλία δόξειεν ἂν εἶναι ὕπειξίς τις ψυχῆς ἐκ φόβου [V: ἔμφοβος] , ὁ δὲ δειλὸς τοιοῦτός τις, [2] οἷος πλέων τὰς ἄκρας φάσκειν ἡμιολίας εἶναι· καὶ κλυδωνίου γενομένου ἐρωτᾶν, εἴ τις μὴ μεμύηται τῶν πλεόντων· καὶ τοῦ κυβερνήτου ἀνακύπτων μὲν πυνθάνεσθαι, εἰ μεσοπορεῖ καὶ τί αὐτῷ δοκεῖ τὰ τοῦ θεοῦ, καὶ πρὸς τὸν παρακαθήμενον λέγειν, ὅτι φοβεῖται ἀπὸ ἐνυπνίου τινός· καὶ ἐκδὺς διδόναι τῷ παιδὶ τὸν χιτωνίσκον· καὶ δεῖσθαι πρὸς τὴν γῆν προσάγειν αὑτόν. [3] καὶ στρατευόμενος δὲ &lt;τοῦ&gt; πεζοῦ ἐκβοηθοῦντος &lt;οἷός&gt; τε προσκαλεῖν πάντας κελεύων πρὸς αὑτὸν καταστάντας πρῶτον περιιδεῖν, καὶ λέγειν, ὡς ἔργον διαγνῶναί ἐστι, πότεροί εἰσιν οἱ πολέμιοι. [4] καὶ ἀκούων κραυγῆς καὶ ὁρῶν πίπτοντας εἰπεῖν πρὸς τοὺς παρεστηκότας, ὅτι τὴν σπάθην λαβεῖν ὑπὸ τῆς σπουδῆς ἐπελάθετο, τρέχειν ἐπὶ τὴν σκηνήν, τὸν παῖδα ἐκπέμψας κελεύειν προσκοπεῖσθαι, ποῦ εἰσιν οἱ πολέμιοι, ἀποκρύψαι αὐτὴν ὑπὸ τὸ προσκεφάλαιον, εἶτα διατρίβειν πολὺν χρόνον ὡς ζητῶν. [5] καὶ ἐν τῇ σκηνῇ ὁρῶν τραυματίαν τινὰ προσφερόμενον τῶν φίλων προσδραμὼν καὶ θαρρεῖν κελεύσας ὑπολαβὼν φέρειν. καὶ τοῦτον θεραπεύειν καὶ περισπογγίζειν καὶ παρακαθήμενος ἀπὸ τοῦ ἕλκους τὰς μυίας σοβεῖν καὶ πᾶν μᾶλλον ἢ μάχεσθαι τοῖς πολεμίοις. καὶ τοῦ σαλπιστοῦ δὲ τὸ πολεμικὸν σημήναντος καθήμενος ἐν τῇ σκηνῇ &lt;εἰπεῖν&gt;· Ἄπαγ' ἐς κόρακας· οὐκ ἐάσει τὸν ἄνθρωπον ὕπνου λαβεῖν πυκνὰ σημαίνων. [6] καὶ αἵματος δὲ ἀνάπλεως ἀπὸ τοῦ ἀλλοτρίου τραύματος ἐντυγχάνειν τοῖς ἐκ τῆς μάχης ἐπανιοῦσι καὶ διηγεῖσθαι ὡς κινδυνεύσας· Ἕνα σέσωκα τῶν φίλων. καὶ εἰσάγειν πρὸς τὸν κατακείμενον σκεψομένους τοὺς δημότας, τοὺς φυλέτας καὶ τούτων ἅμ' ἑκάστῳ διηγεῖσθαι, ὡς αὐτὸς αὐτὸν ταῖς ἑαυτοῦ χερσὶν ἐπὶ σκηνὴν ἐκόμισεν.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Cowardice is a certain shrinking of the heart. A coward is a man who, as he sails along, imagines that the cliffs in the distance are pirate ships; if the waves are high, he asks if there’s anybody in the ship’s company who has not been initiated into the mysteries. He bends over toward the helmsman and inquires whether he intends to keep to the high sea, and what he thinks of the weather; and to his companion says that he is in terror in consequence of a dream he has had; and he takes off his tunic and gives it to his slave, and begs to be set on shore. In a campaign, when the infantry march forth, he bids his comrades stand by him and look sharp, urging the importance of finding out whether yonder object be the foe or not. When he hears the sound of battle, and sees men fall, he says to those about him that, in his haste, he has forgotten to take his sword; then he runs back to his tent, sends his servant out and bids him see where the enemy are; meanwhile he hides his weapon under his pillow, and then wastes a long time hunting for it. While in his tent, seeing one of his companions brought wounded from the field, he runs out, bids the fellow “Cheer up!” and lends a hand to carry the stretcher. And then he stays to tend the sufferer, washes his wounds, and sits by his side driving away the flies,—anything but fight the enemy. When the trumpeter sounds the signal for a fresh onset, he exclaims as he sits in his tent: “Plague take him! He won’t let the poor fellow get to sleep with his eternal bugling.” Then, staining himself with blood from the other’s wound, he meets the troops as they return from battle, and pretending to have been in the thick of the fight, he exclaims, “I’ve saved a comrade!” And then he takes his demesmen and tribesmen into the tent, and assures each one of them that he himself brought the wounded man to the tent with his own hands.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

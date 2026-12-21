@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="27">
+        <head>ΟΨΙΜΑΘΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἡ δὲ ὀψιμαθία φιλοπονία &lt;περὶ παιδείαν&gt; δόξειεν ἂν εἶναι ὑπὲρ τὴν ἡλικίαν, ὁ δὲ ὀψιμαθὴς τοιοῦτός τις, [2] οἷος ῥήσεις μανθάνειν ἑξήκοντα ἔτη γεγονὼς καὶ ταύτας λέγων παρὰ πότον ἐπιλανθάνεσθαι. [3] καὶ παρὰ τοῦ υἱοῦ μανθάνειν “τὸ ἐπὶ δόρυ” καὶ “ἐπὶ ἀσπίδα” καὶ “ἐπ' οὐράν”. [4] καὶ εἰς [τὰ] Ἡρῷα συμβαλλόμενος [Navarre: συμβάλλεσθαι] τοῖς μειρακίοις λαμπάδα τρέχειν. [5] ἀμέλει δὲ κἄν που κληθῇ εἰς Ἡράκλειον &lt;συνθύσων&gt;, ῥίψας τὸ ἱμάτιον τὸν βοῦν αἴρεσθαι, ἵνα τραχηλίσῃ. [6] καὶ προσανατρίβεσθαι εἰσιὼν εἰς τὰς παλαίστρας. [7] καὶ ἐν τοῖς θαύμασι τρία ἢ τέτταρα πληρώματα ὑπομένειν τὰ ᾄσματα ἐκμανθάνων. [8] καὶ τελούμενος τῷ Σαβαζίῳ σπεῦσαι, ὅπως καλλιστεύσῃ παρὰ τῷ ἱερεῖ. [9] καὶ ἐρῶν ἑταίρας καὶ κριοὺς προσβάλλων ταῖς θύ&lt;ραις&gt; πληγὰς εἰληφὼς ὑπ' ἀντεραστοῦ δικάζεσθαι. [10] καὶ εἰς ἀγρὸν ἐφ' ἵππου ἀλλοτρίου ἐποχούμενος [Navarre: κατοχούμενος] ἅμα μελετᾶν ἱππάζεσθαι καὶ πεσὼν τὴν κεφαλὴν κατεαγέναι. [11] καὶ ἐν δεκαδισταῖς συνάγειν τοὺς μετ' αὐτοῦ συναύξοντας. [12] καὶ μακρὸν ἀνδριάντα παίζειν πρὸς τὸν ἑαυτοῦ ἀκόλουθον. [13] καὶ διατοξεύεσθαι καὶ διακοντίζεσθαι τῷ τῶν παιδίων παιδαγωγῷ καὶ ἅμα μανθάνειν παρ' αὑτοῦ &lt;παραινεῖν&gt;, ὡς ἂν καὶ ἐκείνου μὴ ἐπισταμένου. [14] καὶ παλαίων δ' ἐν τῷ βαλανείῳ πυκνὰ τὴν ἕδραν στρέφειν, ὅπως πεπαιδεῦσθαι δοκῇ. [15] καὶ ὅταν ὦσι &lt;χοροὶ&gt; γυναικῶν [suppl. Diels: ὦσιν ἐγγὺς γυναῖκες], μελετᾶν ὀρχεῖσθαι αὐτὸς αὑτῷ τερετίζων.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            The late learner has a fondness for study late in life. He commits whole passages of poetry to memory when sixty years of age; but when he essays to quote them at a banquet his memory trips. From his son, he learns “Forward march!” “Shoulder arms!” “’Bout face!” At the feast of heroes he pits himself against the boys in the torch-race; and of course when he is invited to the temple of Hercules, he throws aside his mantle, and makes ready to lift the steer, that he may bend back its neck. He goes to the wrestling-grounds and joins in the matches. At the shows he stays one performance after another until he has learned the songs by heart. If he is dedicated to Sabazius, he is eager to be declared the fairest; if he falls in love with some damsel, he makes an onset on her door, only to be assaulted by a rival and hauled before the court. He makes a trip to the country on a mare he has never before ridden, and, essaying feats of horsemanship on the road, he falls and breaks his head. He joins a boys’ club too, and entertains the members at his house; he plays “ducks and drakes” with his servant, and competes at archery and javelin-throwing with his children’s tutor, and he expects the tutor, as though ignorant of these sports, to learn them from him. He wrestles at the baths, turning a bench nimbly about to create the impression that he has been well trained in the art; and if women happen to be standing near, he trips a dance, whistling his own music.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

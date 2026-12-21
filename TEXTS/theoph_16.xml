@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="16">
+        <head></head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἀμέλει ἡ δεισιδαιμονία δόξειεν &lt;ἂν&gt; εἶναι δειλία πρὸς τὸ δαιμόνιον, ὁ δὲ δεισιδαίμων τοιοῦτός τις [2] οἷος, ἐπὶ Χοῶν ἀπονιψάμενος τὰς χεῖρας καὶ περιρρανάμενος ἀπὸ ἱεροῦ δάφνην εἰς τὸ στόμα λαβὼν οὕτω τὴν ἡμέραν περιπατεῖν. [3] καὶ τὴν ὁδὸν ἐὰν ὑπερδράμῃ γαλῆ, μὴ πρότερον πορευθῆναι, ἕως διεξέλθῃ τις ἢ λίθους τρεῖς ὑπὲρ τῆς ὁδοῦ διαβάλῃ. [4] καὶ ἐὰν ἴδῃ ὄφιν ἐν τῇ οἰκίᾳ, ἐὰν παρείαν, Σαβάζιον καλεῖν, ἐὰν δὲ ἱερόν, ἐνταῦθα ἡρῷον εὐθὺς ἱδρύσασθαι. [5] καὶ τῶν λιπαρῶν λίθων τῶν ἐν ταῖς τριόδοις παριὼν ἐκ τῆς ληκύθου ἔλαιον καταχεῖν καὶ ἐπὶ γόνατα πεσὼν καὶ προσκυνήσας ἀπαλλάττεσθαι. [6] καὶ ἐὰν μῦς θύλακον ἀλφίτων διαφάγῃ, πρὸς τὸν ἐξηγητὴν ἐλθὼν ἐρωτᾶν, τί χρὴ ποιεῖν, καὶ ἐὰν ἀποκρίνηται αὐτῷ ἐκδοῦναι τῷ σκυτοδέψῃ ἐπιρράψαι, μὴ προσέχειν τούτοις, ἀλλ' ἀποτραπεὶς ἐκθύσασθαι. [7] καὶ πυκνὰ δὲ τὴν οἰκίαν καθᾶραι δεινὸς Ἑκάτης φάσκων ἐπαγωγὴν γεγονέναι. [8] κἂν γλαῦκες βαδίζοντος αὐτοῦ ταράττωνται, [καὶ] εἴπας· Ἀθηνᾶ κρείττων, παρελθεῖν οὕτω. [9] καὶ οὔτε ἐπιβῆναι μνήματι οὔτ' ἐπὶ νεκρὸν οὔτ' ἐπὶ λεχὼ ἐλθεῖν ἐθελῆσαι, ἀλλὰ τὸ μὴ μιαίνεσθαι συμφέρον αὑτῷ φῆσαι εἶναι. [10] καὶ ταῖς τετράσι δὲ καὶ ἑβδόμαις προστάξας οἶνον ἕψειν τοῖς ἔνδον, ἐξελθὼν ἀγοράσαι μυρσίνας, λιβανωτόν, πόπανα καὶ εἰσελθὼν εἴσω στεφανοῦν τοὺς Ἑρμαφροδίτους [Steinmetz: Ἑρμᾶς, ἀφρονεῖν] ὅλην τὴν ἡμέραν. [11] καὶ ὅταν ἐνύπνιον ἴδῃ, πορεύεσθαι πρὸς τοὺς ὀνειροκρίτας, πρὸς τοὺς μάντεις, πρὸς τοὺς ὀρνιθοσκόπους, ἐρωτήσων, τίνι θεῶν -ἢ θεᾷ- προσεύχεσθαι δεῖ. καὶ τελεσθησόμενος πρὸς τοὺς Ὀρφεοτελεστὰς κατὰ μῆνα πορεύεσθαι μετὰ τῆς γυναικός -ἐὰν δὲ μὴ σχολάζῃ ἡ γυνή, μετὰ τῆς τίτθης- καὶ τῶν παιδίων. [12] [καὶ τῶν περιρραινομένων ἐπὶ θαλάττης ἐπιμελῶς δόξειεν ἂν εἶναι.] [13] κἄν ποτε ἐπίδῃ σκορόδῳ ἐστεμμένον τῶν ἐπὶ ταῖς τριόδοις, ἀπελθὼν κατὰ κεφαλῆς λούσασθαι καὶ ἱερείας καλέσας σκίλλῃ ἢ σκύλακι κελεῦσαι αὑτὸν περικαθᾶραι. [14] μαινόμενον δὲ ἰδὼν ἢ ἐπίληπτον φρίξας εἰς κόλπον πτύσαι.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            uperstition is a crouching fear of unseen powers. The superstitious man is the sort of person who begins the day only after he has sprinkled himself, washed his hands with holy water, and taken a sprig of laurel in his mouth. If a weasel cross his path, he will not go a step further until some one else has crossed, or until he has thrown three stones over the way. If he sees a snake in his house, he prays to Sabazius (provided it is a copperhead) or, if it be a sacred serpent, he straightway builds a shrine upon the spot. As he passes by the consecrated stones at the cross-roads, he pours oil on them from his flask, falls on his knees, and prays before he goes further. If a mouse should gnaw through a leather flour-bag, he goes to the seer and asks what he shall do. If the seer bids him give the bag to the cobbler to be sewn up, he pays no heed to him, but goes his way and offers up the bag as a holy sacrifice. He is given to purifying his house often by religious rites and insists it is haunted by Hecate. When he takes a walk and hears an owl hoot, he is terrified and cries out: “Athena! thine is the power!” and so walks on. He will not step on a grave, nor go up to a corpse, nor to a woman in confinement, but says it is not well to risk pollution. He orders his domestics to mull the wine on the fourth and seventh of the month, while he goes out and buys myrtle, incense, and holy cakes; on his return he spends the livelong day in crowning the images of Hermaphroditus. When he has had a vision, he goes to the soothsayer, the seer, or the augur, to ask to what god or goddess he must pray. He goes to the Orphic mysteries to be initiated into them. You will be sure to find him amongst the people who frequent the beach to besprinkle themselves. Every month he goes there with his wife, or if his wife is busy, then with the nurse and children. If he observes any one at the cross-roads crowned with garlic, on his return he washes himself from head to foot, summons a priestess, and gives orders to celebrate rites of purification either with an onion or a small dog. Whenever he sees a madman or an epileptic, he shakes with terror and spits in his bosom.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

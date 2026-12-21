@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="29">
+        <head>ΦΙΛΟΠΟΝΗΡΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ φιλοπονηρία ἐπιθυμία κακίας, ὁ δὲ φιλοπόνηρός ἐστι τοιόσδε τις, [2] οἷος ἐντυγχάνειν τοῖς ἡττημένοις καὶ δημοσίους ἀγῶνας ὠφληκόσι καὶ ὑπολαμβάνειν, ἐὰν τούτοις χρῆται, ἐμπειρότερος γενήσεσθαι καὶ φοβερώτερος. [3] καὶ ἐπὶ τοῖς χρηστοῖς εἰπεῖν, ὡς γίνεται κατὰ φύσιν [ὡς] οὐδεὶς [ἐστι] χρηστός, καὶ ὁμοίους πάντας εἶναι, καὶ ἐπισκῆψαι δέ, ὡς χρηστός ἐστι. [4] καὶ τὸν πονηρὸν δὲ εἰπεῖν ἐλεύθερον, ἐὰν βούληταί τις εἰς π&lt;εῖραν ἐλθεῖν&gt;, καὶ τὰ μὲν ἄλλα ὁμολογεῖν ἀληθῆ ὑπὲρ αὐτοῦ λέγεσθαι ὑπὸ τῶν ἀνθρώπων, ἔνια δὲ ἀνανεύειν· φῆσαι γὰρ αὐτὸν εὐφυῆ καὶ φιλέταιρον καὶ ἐπιδέξιον· καὶ διατείνεσθαι δὲ ὑπὲρ αὐτοῦ, ὡς οὐκ ἐντετύχηκεν ἀνθρώπῳ ἱκανωτέρῳ· καὶ εὔνους δὲ εἶναι αἰτίῳ ἐν ἐκκλησίᾳ λέγοντι ἢ ἐπὶ δικαστηρίῳ κρινομένῳ· καὶ πρὸς &lt;τοὺς&gt; καθημένους δὲ εἰπεῖν δεινός, ὡς οὐ δεῖ τὸν ἄνδρα, ἀλλὰ τὸ πρᾶγμα κρίνεσθαι· καὶ φῆσαι αὐτὸν κύνα εἶναι τοῦ δήμου, φυλάττειν γὰρ αὐτὸν τοὺς ἀδικοῦντας· καὶ εἰπεῖν, ὡς Οὐχ ἕξομεν τοὺς ὑπὲρ τῶν κοινῶν συναχθεσθησομένους, ἂν τοὺς τοιούτους προώμεθα. [5] δεινὸς δὲ καὶ προστατῆσαι φαύλων καὶ συνηγορῆσαι ἐν δικαστηρίοις ἐπὶ πονηροῖς πράγμασιν καὶ κρίσιν κρίνων ἐκδέχεσθαι τὰ ὑπὸ τῶν ἀντιδίκων λεγόμενα ἐπὶ τὸ χεῖρον. [6] [καὶ τὸ ὅλον &lt;ἡ&gt; φιλοπονηρία ἀδελφή ἐστι τῆς πονηρίας. καὶ ἀληθές ἐστι τὸ τῆς παροιμίας, τὸ ὅμοιον πρὸς τὸ ὅμοιον πορεύεσθαι.]
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Viciousness is love of what is bad. The vicious man is one who associates with men convicted in public suits, and who assumes that, if he makes friends of these fellows, he will gain in knowledge of the world, and so will be more feared. Of upright men, he declares that no one is by nature upright, but that all men are alike, and he even reproaches the man who is honorable. The bad man, he asserts, is free from prejudice, if one will but make the trial, and, while in some respects he admits that men speak truly of such a man, in others he refuses to allow it. “For,” says he, “the fellow is clever, companionable, and a gentleman;” in fact, he maintains that he never met so talented a person. He supports him, therefore, when he speaks in the assembly or is defendant in court, and to those sitting in judgment he’s apt to say that one must judge not the man, but the facts; and he declares that his friend is the very watch-dog of the people, “for he watches out for evil-doers”; and he adds: “We shall no longer have men to burden themselves with a care for the common weal, if we abandon men like him.” It’s the vicious man’s way to constitute himself the patron of all worthless scamps and to support them before the court in desperate cases; and, when he passes judgment, he puts the worst construction on the arguments of the opposing counsel.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

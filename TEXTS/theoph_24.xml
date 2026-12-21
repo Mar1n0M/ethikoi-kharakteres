@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="24">
+        <head>ΥΠΕΡΗΦΑΝΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ ὑπερηφανία καταφρόνησίς τις πλὴν αὑτοῦ τῶν ἄλλων, ὁ δὲ ὑπερήφανος τοιόσδε τις, [2] οἷος τῷ σπεύδοντι ἀπὸ δείπνου ἐντεύξεσθαι φάσκειν ἐν τῷ περιπατεῖν. [3] καὶ εὖ ποιήσας μεμνῆσθαι φάσκειν. [4] καὶ βαδίζων [ἐν ταῖς ὁδοῖς] τὰς διαίτας κρίνειν [ἐν] τοῖς ἐπιτρέψασι. [5] καὶ χειροτονούμενος ἐξόμνυσθαι τὰς ἀρχάς, οὐ φάσκων σχολάζειν. [6] καὶ προσελθεῖν πρότερος οὐδενὶ θελῆσαι. [7] καὶ τοὺς πωλοῦντάς τι ἢ μεμισθωμένους δεινὸς κελεῦσαι ἥκειν πρὸς αὑτὸν ἅμ' ἡμέρᾳ. [8] καὶ ἐν ταῖς ὁδοῖς πορευόμενος μὴ λαλεῖν τοῖς ἐντυγχάνουσι, κάτω κεκυφώς, ὅταν δὲ αὐτῷ δόξῃ, ἄνω πάλιν. [9] καὶ ἑστιῶν τοὺς φίλους αὐτὸς μὴ συνδειπνεῖν, ἀλλὰ τῶν ὑφ' αὑτόν τινι συντάξαι αὐτῶν ἐπιμελεῖσθαι. [10] καὶ προαποστέλλειν δὲ, ἐπὰν πορεύηται, τὸν ἐροῦντα, ὅτι προσέρχεται. [11] καὶ οὔτε ἐπ' ἀλειφόμενον αὑτὸν οὔτε λουόμενον οὔτε ἐσθίοντα ἐᾶσαι ἂν εἰσελθεῖν. ἀμέλει δὲ καὶ λογιζόμενος πρός τινα τῷ παιδὶ συντάξαι τὰς ψήφους διωθεῖν καὶ κεφάλαιον ποιήσαντι γράψαι αὐτῷ εἰς λόγον. [12] καὶ ἐπιστέλλων μὴ γράφειν, ὅτι Χαρίζοιο ἄν μοι, ἀλλ' ὅτι Βούλομαι γενέσθαι, καὶ Ἀπέσταλκα πρὸς σὲ ληψόμενος, καὶ Ὅπως ἄλλως μὴ ἔσται, καὶ Τὴν ταχίστην.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Pompousness is contempt for everybody save one’s self. If you have urgent business, the pompous man will tell you that he will meet you after dinner on his walk. If he has done you a favor, he reminds you of it. When elected to office he declines, saying under oath he has no leisure. He is not disposed to make the first call on anybody. Tradesmen and hired men he orders to come to him by daybreak. As he passes along the street, he does not greet the men he meets; he lowers his eyes and when it suits him raises them again. If he entertains friends he does not dine with them, but instructs some of his underlings to attend to the duties of entertainment. He sends a messenger ahead when he makes a call, to say that he approaches. He allows no one to enter while he is at his oil-rub, his bath, or his dinner. When he is casting an account, he instructs a slave to set down the items, foot up the total, and arrange it in a statement for him. He does not write in a letter: “You would do me a favor,” but “I want this done,” and “I have sent for this and wish to have it,” and “See to it that my orders are followed precisely,” and “Have this done immediately.”
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

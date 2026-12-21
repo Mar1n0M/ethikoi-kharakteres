@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrasus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="30">
+        <head>ΑΙΣΧΡΟΚΕΡΔΕΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἡ δὲ αἰσχροκέρδειά ἐστιν ἐπιθυμία κέρδους αἰσχροῦ, ἔστι δὲ τοιοῦτος ὁ αἰσχροκερδής, [2] οἷος ἑστιῶν ἄρτους ἱκανοὺς μὴ παραθεῖναι [3] καὶ δανείσασθαι παρὰ ξένου παρ' αὑτῷ καταλύοντος. [4] καὶ διανέμων μερίδας φῆσαι δίκαιον εἶναι διμοίρῳ τῷ διανέμοντι δίδοσθαι καὶ εὐθὺς αὑτῷ νεῖμαι. [5] καὶ οἰνοπωλῶν κεκραμένον τὸν οἶνον τῷ φίλῳ ἀποδόσθαι. [6] καὶ ἐπὶ θέαν τηνικαῦτα πορεύεσθαι ἄγων τοὺς υἱεῖς, ἡνίκα προῖκα ἀφιᾶσιν οἱ θεατρῶναι. [7] καὶ ἀποδημῶν δημοσίᾳ τὸ μὲν ἐκ τῆς πόλεως ἐφόδιον οἴκοι καταλιπεῖν, παρὰ δὲ τῶν συμπρεσβευτῶν δανείζεσθαι· καὶ τῷ ἀκολούθῳ μεῖζον φορτίον ἐπιθεῖναι ἢ δύναται φέρειν καὶ ἐλάχιστα ἐπιτήδεια τῶν ἄλλων παρέχειν· καὶ ξενίων τὸ μέρος τὸ αὑτοῦ ἀπαιτήσας ἀποδόσθαι. [8] καὶ ἀλειφόμενος ἐν τῷ βαλανείῳ [καὶ] εἰπών· Σαπρόν γε τὸ ἔλαιον ἐπρίω, ὦ παιδάριον· τῷ ἀλλοτρίῳ ἀλείφεσθαι. [9] καὶ τῶν εὑρισκομένων χαλκῶν ἐν ταῖς ὁδοῖς ὑπὸ τῶν οἰκετῶν δεινὸς ἀπαιτῆσαι τὸ μέρος, κοινὸν εἶναι φήσας τὸν Ἑρμῆν. [10] καὶ θοἰμάτιον ἐκδοῦναι πλῦναι καὶ χρησάμενος παρὰ γνωρίμου ἐφελκύσαι πλείους ἡμέρας, ἕως ἂν ἀπαιτηθῇ. [11] καὶ τὰ τοιαῦτα· Φειδωνείῳ μέτρῳ τὸν πύνδακα εἰσκεκρουμένῳ μετρεῖν αὐτὸς τοῖς ἔνδον τὰ ἐπιτήδεια σφόδρα ἀποψῶν. [12] ὑποπρίασθαι φίλου δοκοῦντος πρὸς τρόπου πωλεῖν. [13] καὶ χρέος δὲ ἀποδιδοὺς τριάκοντα μνῶν ἔλαττον τέτταρσι δραχμαῖς ἀποδοῦναι. [14] καὶ τῶν υἱῶν δὲ μὴ πορευομένων εἰς τὸ διδασκαλεῖον τὸν μῆνα ὅλον διά τιν' ἀρρωστίαν ἀφαιρεῖν τοῦ μισθοῦ κατὰ λόγον· καὶ τὸν Ἀνθεστηριῶνα μῆνα μὴ πέμπειν αὐτοὺς εἰς τὰ μαθήματα διὰ τὸ θέας εἶναι πολλάς, ἵνα μὴ τὸν μισθὸν ἐκτίνῃ. [15] καὶ παρὰ παιδὸς κομιζόμενος ἀποφορὰν τοῦ χαλκοῦ τὴν ἐπικαταλλαγὴν προσαπαιτεῖν, [καὶ] λογισμὸν δὲ λαμβάνων παρὰ τοῦ χειρίζοντος. [16] καὶ φράτορας ἑστιῶν αἰτεῖν τοῖς ἑαυτοῦ παισὶν ἐκ τοῦ κοινοῦ ὄψον, τὰ δὲ καταλειπόμενα ἀπὸ τῆς τραπέζης ἡμίση τῶν ῥαφανίδων ἀπογράφεσθαι, ἵν' οἱ διακονοῦντες παῖδες μὴ λάβωσι. [17] συναποδημῶν δὲ μετὰ γνωρίμων χρήσασθαι τοῖς ἐκείνων παισί, τὸν δὲ ἑαυτοῦ ἔξω μισθῶσαι καὶ μὴ ἀναφέρειν εἰς τὸ κοινὸν τὸν μισθόν. [18] ἀμέλει δὲ καὶ συναγόντων παρ' αὐτῷ ὑποθεῖναι τῶν παρ' ἑαυτοῦ διδομένων ξύλων καὶ φακῶν καὶ ὄξους καὶ ἁλῶν καὶ ἐλαίου τοῦ εἰς τὸν λύχνον. [19] καὶ γαμοῦντός τινος τῶν φίλων καὶ ἐκδιδομένου θυγατέρα πρὸ χρόνου τινὸς ἀποδημῆσαι, ἵνα &lt;μὴ&gt; προπέμψῃ προσφοράν. [20] καὶ παρὰ τῶν γνωρίμων τοιαῦτα κίχρασθαι, ἃ μήτ' ἂν ἀπαιτήσαι μὴτ' ἀπ' ἀποδιδόντων ταχέως ἄν τις κομίσαιτο.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Avarice is greedy love of gain. When the avaricious man gives a dinner, he puts scant allowance of bread on the table. He borrows money of a stranger who is lodging with him. When he distributes the portions at table, he says it is fair for the laborer to receive double and straightway loads his own plate. He engages in wine traffic, and sells adulterated liquors even to his friend. He goes to the show and takes his children with him, on the days when spectators are admitted to the galleries free. When he is the people’s delegate, he leaves at home the money provided by the city, and borrows from his fellow commissioners. He loads more luggage on his porter than the man can carry, and provides him with the smallest rations of any man in the party. When presents are given the delegates by foreign courts, he demands his share at once, and sells it. At the bath he says the oil brought him is bad, and shouts: “Boy, the oil is rancid;” and in its stead takes what belongs to another. If his servants find money on the highway, he demands a share of it, saying: “Luck’s gifts are common property.” When he sends his cloak to be cleaned, he borrows another from an acquaintance and keeps it until it is asked for. He also does this sort of thing: he uses King Frugal’s measure with the bottom dented in, for doling out supplies to his household and then secretly brushes off the top. He sells underweight even to his friend, who thinks he is buying according to market standard. When he pays a debt of thirty pounds, he does so with a discount of four shillings. When, owing to sickness, his children are not at school the entire month, he deducts a proportionate amount from the teacher’s pay; and during the month of Anthesterion he does not send them to their studies at all, on account of the frequent shows, and so he avoids tuition fees. If he receives coppers from a slave who has been serving out, he demands in addition the exchange value of silver. When he gets a statement from the deme’s administrator, he demands provision for his slaves at public cost. He makes note of the half-radishes left on the table, to keep the servants from taking them. If he goes abroad with friends, he uses their servants and hires his own out; yet he does not contribute to the common fund the money thus received. When others combine with him to give a banquet at his house, he secretly includes in his account the wood, figs, vinegar, salt, and lamp-oil,—trifles furnished from his supplies. If a marriage is announced in a friend’s family, he goes away a little beforehand, to avoid sending a wedding present. He borrows of friends such articles as they would not ask to have returned, or such as, if returned, they would not readily accept.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

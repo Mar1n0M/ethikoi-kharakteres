@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="26">
+        <head>ΟΛΙΓΑΡΧΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Δόξειεν δ' ἂν εἶναι ἡ ὀλιγαρχία φιλαρχία τις ἰσχύος καὶ κέρδους γλιχομένη, ὁ δὲ ὀλιγαρχικὸς τοιοῦτος, [2] οἷος τοῦ δήμου βουλευομένου, τίνας τῷ ἄρχοντι προσαιρήσονται τῆς πομπῆς τοὺς συνεπιμελησομένους, παρελθὼν ἀποφήνασθαι, ὡς δεῖ αὐτοκράτορας τούτους εἶναι, κἂν ἄλλοι προβάλλωνται δέκα, λέγειν· Ἱκανὸς εἷς ἐστι, τοῦτον δὲ ὅτι δεῖ ἄνδρα εἶναι· καὶ τῶν Ὁμήρου ἐπῶν τοῦτο ἓν μόνον κατέχειν, ὅτι <hi rend="italic">Οὐκ ἀγαθὸν πολυκοιρανίη, εἷς κοίρανος ἔστω,</hi> τῶν δὲ ἄλλων μηδὲν ἐπίστασθαι· [3] ἀμέλει δὲ δεινὸς τοῖς τοιούτοις τῶν ὀλίγων &lt;λόγοις&gt; χρήσασθαι, ὅτι Δεῖ αὐτοὺς ἡμᾶς συνελθόντας περὶ τούτων βουλεύσασθαι καὶ ἐκ τοῦ ὄχλου καὶ τῆς ἀγορᾶς ἀπαλλαγῆναι καὶ παύσασθαι ἀρχαῖς πλησιάζοντας καὶ ὑπὸ τούτων οὕτως ὑβριζομένους ἢ τιμωμένους, &lt;καὶ&gt; ὅτι Ἢ τούτους δεῖ ἢ ἡμᾶς οἰκεῖν τὴν πόλιν. [4] καὶ τὸ μέσον δὲ τῆς ἡμέρας ἐξιὼν καὶ τὸ ἱμάτιον ἀναβεβλημένος καὶ μέσην κουρὰν κεκαρμένος καὶ ἀκριβῶς ἀπωνυχισμένος σοβεῖν τοὺς τοιούτους λόγους τραγῳδῶν [Herwerden: &lt;λέγων&gt; τὴν τοῦ Ὠιδείου]· [5] Διὰ τοὺς συκοφάντας οὐκ οἰκητόν ἐστιν ἐν τῇ πόλει, καὶ ὡς Ἐν τοῖς δικαστηρίοις δεινὰ πάσχομεν ὑπὸ τῶν δεκαζομένων, καὶ ὡς Θαυμάζω τῶν πρὸς τὰ κοινὰ προσιόντων, τί βούλονται, καὶ ὡς Ἀχάριστόν ἐστι &lt;τὸ&gt; τοῦ νέμοντος καὶ διδόντος, καὶ ὡς αἰσχύνεται ἐν τῇ ἐκκλησίᾳ, ὅταν παρακάθηταί τις αὐτῷ λεπτὸς καὶ αὐχμῶν· [6] καὶ εἰπεῖν· Πότε παυσόμεθα ὑπὸ τῶν λειτουργιῶν καὶ τῶν τριηραρχιῶν ἀπολλύμενοι; καὶ ὡς μισητὸν τὸ τῶν δημαγωγῶν γένος, τὸν Θησέα πρῶτον φήσας τῶν κακῶν τῇ πόλει γεγονέναι αἴτιον· τοῦτον γὰρ ἐκ δώδεκα πόλεων εἰς μίαν καταγαγεῖν τὰ &lt;πλήθη&gt; λυθείσης βασιλείας· καὶ δίκαια αὐτὸν παθεῖν· πρῶτον γὰρ αὐτὸν ἀπολέσθαι ὑπ' αὐτῶν· καὶ τοιαῦτα ἕτερα πρὸς τοὺς ξένους καὶ τῶν πολιτῶν τοὺς ὁμοτρόπους καὶ ταὐτὰ προαιρουμένους.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Oligarchy is a love of power that clings tightly to personal advantage. The oligarch rises in the people’s councils, when assistants to the archon are elected for the management of a fête, and says: “These men must have absolute control.” And although others have suggested ten, he insists that one is enough, but he must be a man. The only line of Homer that stays in his memory is: “A crowd’s rule is bad; let there be one ruler.” He knows no other verse. He is, however, an adept at such phrases as this: “We must hold a caucus and make our plans; we must cut loose from mob and market; we must throw aside the annoyance of petty office and of insult or honor at the masses’ whim; we or they must rule the state.” At midday he goes out with his mantle thrown about him, his hair dressed in the mode and his nails fashionably trimmed; he promenades down Odeon Way ejaculating: “Sycophants have made the city no longer habitable. What outrages we endure in court from our persecutors! Why men nowadays go into office, is a marvel to me. How ungrateful the mob is! although one is always giving, giving.” If, at the Assembly, a naked, hungry vagabond sits next to him, he complains of the outrage. “When,” he asks, “is a stop to be put to this ruin of our property by taxation for fêtes and navy? How odious is this crew of demagogues! Theseus,” he says, “was the forefront of all this offending, for out of twelve cities, he brought the masses into one, to overthrow the monarchies. He met his just reward,—he was the first to fall a victim at their hands.” This is the way he talks to foreigners and to citizens of his own temper and party.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

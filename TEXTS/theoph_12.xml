@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="12">
+        <head>ΑΚΑΙΡΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἡ μὲν οὖν ἀκαιρία ἐστὶν ἐπίτευξις [χρόνου] λυποῦσα τοὺς ἐντυγχάνοντας, ὁ δὲ ἄκαιρος τοιοῦτός τις, [2] οἷος ἀσχολουμένῳ προσελθὼν ἀνακοινοῦσθαι. [3] καὶ πρὸς τὴν αὑτοῦ ἐρωμένην κωμάζειν πυρέττουσαν. [4] καὶ δίκην ὠφληκότα ἐγγύης προσελθὼν κελεῦσαι αὑτὸν ἀναδέξασθαι. [5] καὶ μαρτυρήσων παρεῖναι τοῦ πράγματος ἤδη κεκριμένου. [6] καὶ κεκλημένος εἰς γάμους τοῦ γυναικείου γένους κατηγορεῖν. [7] καὶ ἐκ μακρᾶς ὁδοῦ ἥκοντα ἄρτι παρακαλεῖν εἰς περίπατον. [8] δεινὸς δὲ καὶ προσάγειν ὠνητὴν πλείω διδόντα ἤδη πεπρακότι. [8] καὶ ἀκηκοότας καὶ μεμαθηκότας ἀνίστασθαι ἐξ ἀρχῆς διδάσκων. [9] καὶ προθύμως δὲ ἐπιμεληθῆναι, ἃ μὴ βούλεταί τις γενέσθαι, αἰσχύνεται δὲ ἀπείπασθαι. [10] καὶ θύοντας καὶ ἀναλίσκοντας ἥκειν τόκον ἀπαιτήσων. [11] καὶ μαστιγουμένου οἰκέτου παρεστὼς διηγεῖσθαι, ὅτι καὶ αὑτοῦ ποτε παῖς οὕτως πληγὰς λαβὼν ἀπήγξατο. [12] καὶ παρὼν διαίτῃ συγκρούειν, ἀμφοτέρων βουλομένων διαλύεσθαι. [13] καὶ ὀρχησόμενος ἅψασθαι ἑτέρου μηδέπω μεθύοντος.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Tactlessness is the faculty of hitting a moment that is unpleasant to the persons concerned. The tactless man is the sort of person who selects a man’s busy hour to go and confer with him. He serenades his sweetheart when she has a fever. If an acquaintance has just lost bail-money on a friend, he hunts him up and asks him to be his surety. After a verdict has been rendered he appears at the trial to give evidence. At a wedding where he is a guest he declaims against womankind. When a friend has just finished a long journey he invites him to go for a walk. He has a faculty for fetching a higher bidder for an article after it has been sold; and in a group of companions he gets up and explains from the beginning a story which the others have just heard and have completely understood. He is anxious to give himself the trouble to do what nobody wants done, and yet what nobody likes to decline. When men are in the midst of religious offerings and are making outlay of money, he goes to collect his interest. If he happens to be standing by when a slave is flogged, he tells the story of how he once flogged a slave, who then went away and hanged himself. If he is arbitrator in a dispute, he sets both contestants by the ears just at the moment when they are ready to settle their differences. When he wants to dance he takes a partner who is not yet merry.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

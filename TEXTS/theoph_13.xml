@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="13">
+        <head>ΠΕΡΙΕΡΓΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἀμέλει &lt;ἡ&gt; περιεργία δόξει εἶναι προσποίησίς τις λόγων καὶ πράξεων μετὰ εὐνοίας, ὁ δὲ περίεργος τοιοῦτός τις, [2] &lt;οἷος&gt; ἐπαγγέλλεσθαι ἀναστάς, ἃ μὴ δυνήσεται. [3] καὶ ὁμολογουμένου τοῦ πράγματος δικαίου εἶναι ἐντείνας ἐλεγχθῆναι. [4] καὶ πλείω δὲ ἐπαναγκάσαι τὸν παῖδα κεράσαι, ἢ ὅσα δύνανται οἱ παρόντες ἐκπιεῖν. [5] καὶ διείργειν τοὺς μαχομένους, &lt;καὶ&gt; οὓς οὐ γινώσκει. [6] καὶ ἀτραποῦ ἡγήσασθαι, εἶτα μὴ δύνασθαι εὑρεῖν, οὗ πορεύεται. [7] καὶ τὸν στρατηγὸν προσελθὼν ἐρωτῆσαι, πότε μέλλει παρατάττεσθαι, καὶ τί μετὰ τὴν αὔριον παραγγελεῖ. [8] καὶ προσελθὼν τῷ πατρὶ εἰπεῖν, ὅτι ἡ μήτηρ ἤδη καθεύδει ἐν τῷ δωματίῳ. [9] καὶ ἀπαγορεύοντος τοῦ ἰατροῦ, ὅπως μὴ δώσει οἶνον τῷ μαλακιζομένῳ, φήσας βούλεσθαι διάπειραν λαμβάνειν, εὖ ποτίσαι τὸν κακῶς ἔχοντα. [10] καὶ γυναικὸς δὲ τελευτησάσης ἐπιγράψαι ἐπὶ τὸ μνῆμα τοῦ τε ἀνδρὸς αὐτῆς καὶ τοῦ πατρὸς καὶ τῆς μητρὸς καὶ αὐτῆς τῆς γυναικὸς τοὔνομα καὶ ποδαπή ἐστι, καὶ προσεπιγράψαι, ὅτι οὗτοι πάντες χρηστοὶ ἦσαν. [11] καὶ ὀμνύναι μέλλων εἰπεῖν πρὸς τοὺς περιεστηκότας, ὅτι Καὶ πρότερον πολλάκις ὀμώμοκα.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Over-zealousness is an excess in saying or doing,—with good intentions, of course. The over-zealous man is one who gets up in public and engages to do things which he cannot perform. In cases where no doubt exists in the mind of anyone else, he raises some objection—only to be refuted. At a banquet, he forces the servants to mix more wine than the guests can drink. If he sees two men in a quarrel, he strives to part them though he knows neither one. Leaving the main road he leads his friends upon a by-path and presently cannot find his way. He accosts his commander and inquires when he is going to draw up the troops for battle, and what orders he intends to issue for day after to-morrow. He goes and tells his father that his mother is already asleep in her chamber. If the doctor gives instructions that no wine be given a patient, he administers “just a little,” on the plea that he wants to set the sufferer right. And when a woman dies, he has carved on the tombstone her husband’s name, and her father’s and her mother’s, along with the woman’s own name and her native place, and adds: “Worthy people, all of them.” In court, as he takes the oath, he remarks to the bystanders, “I have done this many a time before.”
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

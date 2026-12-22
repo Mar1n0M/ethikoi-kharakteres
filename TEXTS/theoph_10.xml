@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="10">
+        <head>ΜΙΚΡΟΛΟΓΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ μικρολογία φειδωλία τοῦ διαφόρου ὑπὲρ τὸν καιρόν, ὁ δὲ μικρολόγος τοιοῦτός τις, [2] οἷος ἐν τῷ μηνὶ ἡμιωβόλιον ἀπαιτεῖν [ἐλθὼν] ἐπὶ τὴν οἰκίαν. [3] καὶ ὁμοσιτῶν ἀριθμεῖν τὰς κύλικας, πόσας ἕκαστος πέπωκε, καὶ ἀπάρχεσθαι ἐλάχιστον τῇ Ἀρτέμιδι τῶν συνδειπνούντων. [4] καὶ ὅσα μικροῦ τις πριάμενος λογίζεται, περιττὰ φάσκειν εἶναι. [5] καὶ οἰκέτου χύτραν ἔνην ἢ λοπάδα κατάξαντος εἰσπρᾶξαι ἀπὸ τῶν ἐπιτηδείων. [6] καὶ τῆς γυναικὸς ἐκβαλούσης τρίχαλκον οἷος μεταφέρειν τὰ σκεύη καὶ τὰς κλίνας καὶ τὰς κιβωτοὺς καὶ διφᾶν τὰ καλύμματα. [7] καὶ ἐάν τι πωλῇ, τοσούτου ἀποδόσθαι, ὥστε μὴ λυσιτελεῖν τῷ πριαμένῳ. [8] καὶ οὐκ ἂν ἐᾶσαι οὔτε συκοτραγῆσαι ἐκ τοῦ αὑτοῦ κήπου οὔτε διὰ τοῦ αὑτοῦ ἀγροῦ πορευθῆναι οὔτε ἐλάαν ἢ φοίνικα τῶν χαμαὶ πεπτωκότων ἀνελέσθαι. [9] καὶ τοὺς ὅρους δ' ἐπισκοπεῖσθαι ὁσημέραι εἰ διαμένουσιν οἱ αὐτοί. [10] δεινὸς δὲ καὶ ὑπερημερίαν πρᾶξαι καὶ τόκον τόκου. [11] καὶ ἑστιῶν δημότας μικρὰ τὰ κρέα κόψας παραθεῖναι. [12] καὶ ὀψωνῶν μηθὲν πριάμενος εἰσελθεῖν. [13] καὶ ἀπαγορεῦσαι τῇ γυναικὶ μήτε ἅλας χρηννύειν μήτε ἐλλύχνιον μήτε κύμινον μήτε ὀρίγανον μήτε ὀλὰς μήτε στέμματα μήτε θυηλήματα, ἀλλὰ λέγειν, ὅτι τὰ μικρὰ ταῦτα πολλά ἐστι τοῦ ἐνιαυτοῦ. [14] [καὶ τὸ ὅλον δὲ τῶν μικρολόγων καὶ τὰς ἀργυροθήκας ἔστιν ἰδεῖν εὐρωτιώσας καὶ τὰς κλεῖς ἰωμένας καὶ αὐτοὺς δὲ φοροῦντας ἐλάττω τῶν μηρῶν τὰ ἱμάτια καὶ ἐκ ληκυθίων μικρῶν πάνυ ἀλειφομένους καὶ ἐν χρῷ κειρομένους καὶ τὸ μέσον τῆς ἡμέρας ὑποδουμένους καὶ πρὸς τοὺς γναφεῖς διατεινομένους, ὅπως τὸ ἱμάτιον αὐτοῖς ἕξει πολλὴν γῆν, ἵνα μὴ ῥυπαίνηται ταχύ.]
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Meanness is undue sparing of expense. The mean man is the sort of person who will go to a creditor’s house and demand a half-penny interest before the month is up. At dinner he counts the glasses each guest drinks, and amongst his fellow banqueters he pours the smallest offering to Artemis. He counts up the price a friend pays for a cheap purchase, exclaiming that it takes his last penny. If a servant breaks a pot or plate he deducts its value from his rations. If his wife has lost a three-farthing piece, he turns the furniture, beds, and cupboards round and round, and hunts between the boards of the floor. When he has anything to sell he puts the price so high that the buyer gets no bargain. He permits no one to take a fig from his garden or to cross his field, or even pick up an olive or a date that has fallen to the ground. He examines his boundary marks every day to see that they have not been touched. And he is always ready in case of default to use the right of seizure and to collect compound interest. When he gives a banquet to his townsmen he cuts the meat in small pieces and sets a portion before each guest. He goes to market, but buys nothing. He forbids his wife to lend salt or a lamp-wick or a pinch of cummin, marjoram, or meal, a fillet or a sacrificial wafer, observing that these trifles make a large sum in the course of a year. In a word, one may see that the mean man’s money chest is mouldy from being unopened, the key rusty, his cloak too scant to reach his thigh; that he uses a mean little oil jar, has his hair cropped to the scalp; he does not wear his boots until midday, and charges the fuller to use plenty of earth on his coat to keep it from soon getting soiled again.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

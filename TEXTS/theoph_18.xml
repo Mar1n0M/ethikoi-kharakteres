@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="18">
+        <head>ΑΠΙΣΤΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστιν ἀμέλει &lt;ἡ&gt; ἀπιστία ὑπόληψίς τις ἀδικίας κατὰ πάντων, ὁ δὲ ἄπιστος τοιοῦτός τις, [2] οἷος ἀποστείλας τὸν παῖδα ὀψωνήσοντα ἕτερον παῖδα πέμπειν τὸν πευσόμενον, πόσου ἐπρίατο. [3] καὶ φέρειν αὐτὸς τὸ ἀργύριον καὶ κατὰ στάδιον καθίζων ἀριθμεῖν, πόσον ἐστί. [4] καὶ τὴν γυναῖκα τὴν αὑτοῦ ἐρωτᾶν κατακείμενος, εἰ κέκλεικε τὴν κιβωτόν, καὶ εἰ σεσήμανται τὸ κυλιούχιον, καὶ εἰ ὁ μοχλὸς εἰς τὴν θύραν τὴν αὐλείαν ἐμβέβληται, καὶ ἂν ἐκείνη φῇ, μηδὲν ἧττον αὐτὸς ἀναστὰς γυμνὸς ἐκ τῶν στρωμάτων καὶ ἀνυπόδητος τὸν λύχνον ἅψας ταῦτα πάντα περιδραμὼν ἐπισκέψασθαι καὶ οὕτω μόλις ὕπνου τυγχάνειν. [5] καὶ τοὺς ὀφείλοντας αὐτῷ ἀργύριον μετὰ μαρτύρων ἀπαιτεῖν τοὺς τόκους, ὅπως μὴ δύναιντο ἔξαρνοι γενέσθαι. [6] καὶ τὸ ἱμάτιον δὲ ἐκδοῦναι δεινὸς οὐχ ὃς βέλτιστα ἐργάσεται, ἀλλ' ὅταν ᾖ ἄξιος ἐγγυητὴς τοῦ κναφέως. [7] καὶ ὅταν ἥκῃ τις αἰτησόμενος ἐκπώματα, μάλιστα μὲν μὴ δοῦναι, ἂν δ' ἄρα τις οἰκεῖος ᾖ καὶ ἀναγκαῖος, μόνον οὐ πυρώσας καὶ στήσας καὶ σχεδὸν ἐγγυητὴν λαβὼν χρῆσαι. [8] καὶ τὸν παῖδα δὲ ἀκολουθοῦντα κελεύειν αὑτοῦ ὄπισθεν μὴ βαδίζειν, ἀλλ' ἔμπροσθεν, ἵνα φυλάττῃ αὐτόν, μὴ ἐν τῇ ὁδῷ ἀποδράσῃ. [9] καὶ τοῖς εἰληφόσι τι παρ' αὐτοῦ καὶ λέγουσι· Πόσου, κατάθου, οὐ γὰρ σχολάζω πω, &lt;εἰπεῖν&gt;· Πέμπειν μηδὲν πραγματεύου· ἐγὼ γάρ, &lt;ἕως&gt; ἂν σὺ σχολάσῃς, συνακολουθήσω.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            suspicion is a kind of belief that everybody is fraudulent. The suspicious man is the sort of person who sends a servant to market and then sends another to watch him and find out the price he pays. When he carries the money himself, he sits down every hundred yards and counts it over. After he is in bed he asks his wife whether she locked the chest and shut the cupboard, and whether the hall-door bolt was pushed well in. If she answers “Yes!” he gets up, nevertheless, and lights a lamp; naked and barefoot he goes around and examines everything. Even then he finds it hard to go to sleep. When he goes to collect interest, he takes witnesses along, lest his debtors deny the claims. He has his cloak dyed, not by the best workman, but by the fuller who can furnish good security. If any one asks the loan of a wine-set, he prefers not to lend it; but if a member of his family or a near relative wants it, he makes the loan; yet he scarcely does so until he has had it assayed and weighed and has received a guarantee for its safe return. He orders his footman not to fall behind him, but to go in front so that by watching him he may prevent his running away. If a purchaser has bought goods of him and says: “Charge the amount to me; I have no time now to send the money,” he replies: “Do not trouble yourself about it; when you have finished your business, I will go with you and get my pay.”
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

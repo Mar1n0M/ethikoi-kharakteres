@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="2">
+        <head>ΚΟΛΑΚΕΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Τὴν δὲ κολακείαν ὑπολάβοι ἄν τις ὁμιλίαν αἰσχρὰν εἶναι, συμφέρουσαν δὲ τῷ κολακεύοντι, τὸν δὲ κόλακα τοιοῦτόν τινα, [2] ὥστε ἅμα πορευόμενον εἰπεῖν· Ἐνθυμῇ, ὡς ἀποβλέπουσι πρὸς σὲ οἱ ἄνθρωποι; τοῦτο δὲ οὐθενὶ τῶν ἐν τῇ πόλει γίνεται πλὴν σοί· ηὐδοκίμεις χθὲς ἐν τῇ στοᾷ· πλειόνων γὰρ ἢ τριάκοντα ἀνθρώπων καθημένων καὶ ἐμπεσόντος λόγου, τίς εἴη βέλτιστος, ἀπ' αὐτοῦ ἀρξαμένους πάντας ἐπὶ τὸ ὄνομα αὐτοῦ κατενεχθῆναι. [3] καὶ ἅμα τοιαῦτα λέγων ἀπὸ τοῦ ἱματίου ἀφελεῖν κροκύδα, καὶ ἐάν τι πρὸς τὸ τρίχωμα [τῆς κεφαλῆς] ὑπὸ πνεύματος προσενεχθῇ ἄχυρον, καρφολογῆσαι, καὶ ἐπιγελάσας δὲ εἰπεῖν· Ὁρᾶς; ὅτι δυεῖν σοι ἡμερῶν οὐκ ἐντετύχηκα, πολιῶν ἔσχηκας τὸν πώγωνα μεστόν, καίπερ εἴ τις καὶ ἄλλος πρὸς τὰ ἔτη ἔχεις μέλαιναν τὴν τρίχα. [4] καὶ λέγοντος δὲ αὐτοῦ τι τοὺς ἄλλους σιωπᾶν κελεῦσαι καὶ ἐπαινέσαι δὲ ἀκούοντος, καὶ ἐπισημήνασθαι δέ, εἰ παύεται, Ὀρθῶς, καὶ σκώψαντι ψυχρῶς ἐπιγελάσαι τό τε ἱμάτιον ὦσαι εἰς τὸ στόμα ὡς δὴ οὐ δυνάμενος κατασχεῖν τὸν γέλωτα. [5] καὶ τοὺς ἀπαντῶντας ἐπιστῆναι κελεῦσαι, ἕως ἂν αὐτὸς παρέλθῃ. [6] καὶ τοῖς παιδίοις μῆλα καὶ ἀπίους πριάμενος εἰσενέγκας δοῦναι ὁρῶντος αὐτοῦ, καὶ φιλήσας δὲ εἰπεῖν· Χρηστοῦ πατρὸς νεόττια. [7] καὶ συνωνούμενος ἐπικρηπῖδας τὸν πόδα φῆσαι εἶναι εὐρυθμότερον τοῦ ὑποδήματος. [8] καὶ πορευομένου πρός τινα τῶν φίλων προδραμὼν εἰπεῖν ὅτι Πρὸς σὲ ἔρχεται, καὶ ἀναστρέψας ὅτι Προσήγγελκά σε. [9] ἀμέλει δὲ καὶ τὰ ἐκ &lt;τῆς&gt; γυναικείας ἀγορᾶς διακονῆσαι δυνατὸς ἀπνευστί. [10] καὶ τῶν ἑστιωμένων πρῶτος ἐπαινέσαι τὸν οἶνον καὶ παραμένων εἰπεῖν· Ὡς μαλακῶς ἐσθίεις, καὶ ἄρας τι τῶν ἀπὸ τῆς τραπέζης φῆσαι· Τουτὶ ἄρα ὡς χρηστόν ἐστι· καὶ ἐρωτῆσαι, μὴ ῥιγοῖ, καὶ εἰ ἐπιβάλλεσθαι βούλεται, καὶ εἴ τι περιστείλῃ αὐτόν, καὶ μὴν ταῦτα λέγων πρὸς τὸ οὖς προσκύπτων διαψιθυρίζειν· καὶ εἰς ἐκεῖνον ἀποβλέπων τοῖς ἄλλοις λαλεῖν. [11] καὶ τοῦ παιδὸς ἐν τῷ θεάτρῳ ἀφελόμενος τὰ προσκεφάλαια αὐτὸς ὑποστρῶσαι. [12] καὶ τὴν οἰκίαν φῆσαι εὖ ἠρχιτεκτονῆσθαι καὶ τὸν ἀγρὸν εὖ πεφυτεῦσθαι καὶ τὴν εἰκόνα ὁμοίαν εἶναι. [13] [καὶ τὸ κεφάλαιον τὸν κόλακα ἔστι θεάσασθαι πάντα καὶ λέγοντα καὶ πράττοντα, ᾧ χαριεῖσθαι ὑπολαμβάνει.]
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Flattery is a cringing sort of conduct that aims to promote the advantage of the flatterer. The flatterer is the kind of man who, as he walks with an acquaintance, says: “Behold! how the people gaze at you! There is not a man in the city who enjoys so much notice as yourself. Yesterday your praises were the talk of the Porch. While above thirty men were sitting there together and the conversation fell upon the topic: ‘Who is our noblest citizen?’ they all began and ended with your name.” As the flatterer goes on talking in this strain he picks a speck of lint from his hero’s cloak; or if the wind has lodged a bit of straw in his locks, he plucks it off and says laughingly, “See you? Because I have not been with you these two days, your beard is turned gray. And yet if any man has a beard that is black for his years, it is you.” While his patron speaks, he bids the rest be silent. He sounds his praises in his hearing and after the patron’s speech gives the cue for applause by “Bravo!” If the patron makes a stale jest, the flatterer laughs and stuffs his sleeve into his mouth as though he could not contain himself. If they meet people on the street, he asks them to wait until master passes. He buys apples and pears, carries them to his hero’s house and gives them to the children, and in the presence of the father, who is looking on, he kisses them, exclaiming: “Bairns of a worthy sire!” When the patron buys a pair of shoes, the flatterer observes: “The foot is of a finer pattern than the boot”; if he calls on a friend, the flatterer trips on ahead and says: “You are to have the honor of his visit”; and then turns back with, “I have announced you.” Of course he can run and do the errands at the market in a twinkle. Amongst guests at a banquet he is the first to praise the wine and, doing it ample justice, he observes: “What a fine cuisine you have!” He takes a bit from the board and exclaims: “What a dainty morsel this is!” Then he inquires whether his friend is chilly, asks if he would like a wrap put over his shoulders, and whether he shall throw one about him. With these words he bends over and whispers in his ear. While his talk is directed to the rest, his eye is fixed on his patron. In the theatre he takes the cushions from the page and himself adjusts them for the comfort of the master. Of his hero’s house he says: “It is well built”; of his farm: “It is well tilled”; and of his portrait: “It is a speaking image.”
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

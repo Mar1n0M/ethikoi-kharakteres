@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="14">
+        <head>ΑΝΑΙΣΘΗΣΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+             Ἔστι δὲ ἡ ἀναισθησία, ὡς ὅρῳ εἰπεῖν, βραδυτὴς ψυχῆς ἐν λόγοις καὶ πράξεσιν, ὁ δὲ ἀναίσθητος τοιοῦτός τις, [2] οἷος λογισάμενος ταῖς ψήφοις καὶ κεφάλαιον ποιήσας ἐρωτᾶν τὸν παρακαθήμενον· Τί γίνεται; [3] καὶ δίκην φεύγων καὶ ταύτην εἰσιέναι μέλλων ἐπιλαθόμενος εἰς ἀγρὸν πορεύεσθαι. [4] καὶ θεωρῶν ἐν τῷ θεάτρῳ μόνος καταλείπεσθαι καθεύδων. [5] καὶ πολλὰ φαγὼν καὶ τῆς νυκτὸς ἐπὶ θάκου ἀνιστάμενος &lt;ἀποπλανώμενος&gt; ὑπὸ κυνὸς τῆς τοῦ γείτονος δηχθῆναι. [6] καὶ λαβών &lt;τι&gt; καὶ ἀποθεὶς αὐτός, τοῦτο ζητεῖν καὶ μὴ δύνασθαι εὑρεῖν. [7] καὶ ἀπαγγέλλοντος αὐτῷ, ὅτι τετελεύτηκέ τις αὐτοῦ τῶν φίλων, ἵνα παραγένηται, σκυθρωπάσας καὶ δακρύσας εἰπεῖν· Ἀγαθῇ τύχῃ. [8] δεινὸς δὲ καὶ ἀπολαμβάνων ἀργύριον ὀφειλόμενον μάρτυρας παραλαβεῖν. [9] καὶ χειμῶνος ὄντος μάχεσθαι τῷ παιδί, ὅτι σικύους οὐκ ἠγόρασεν. [10] καὶ τὰ παιδία ἑαυτοῖς παλαίειν ἀναγκάζων καὶ τροχάζειν [καὶ] εἰς κόπους ἐμβάλλειν. [11] καὶ ἐν ἀγρῷ αὐτὸς φακῆν ἕψων δὶς ἅλας εἰς τὴν χύτραν ἐμβαλὼν ἄβρωτον ποιῆσαι. [12] καὶ ὕοντος τοῦ Διὸς εἰπεῖν· † ἡδύ γε τῶν ἄστρων νομίζει, ὅτι δὴ καὶ οἱ ἄλλοι λέγουσι πίσσης † [13] καὶ λέγοντός τινος· Πόσους οἴει κατὰ τὰς Ἠριαίας [Meursius: Ἱερὰς] πύλας ἐξενηνέχθαι νεκρούς; πρὸς τοῦτον εἰπεῖν· Ὅσοι ἐμοὶ καὶ σοὶ γένοιντο.
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Stupidity one may define as sluggishness in what a man says or does. The stupid man computes a sum, sets down the total, and then asks his neighbor: “How much does it all make?” When he is defendant in a suit and should go to court, he forgets all about it and puts off to his farm. When he goes to a play at the theatre he is the only spectator that is left behind on the benches asleep. He gets up in the night to go out, after he has gorged himself, and is bitten by the neighbor’s dog. He takes a thing and puts it away, but when he comes to look for it he cannot find it. If the death of a friend is announced to him that he may go to the funeral, with a sorrowful air and tears in his eyes he says: “Thank God!” When he goes to receive payment of a debt, he takes witnesses with him. In the winter season he quarrels with his slave because cucumbers have not been provided. He forces his children to wrestle and to run until they fall into a fever. When he is roughing it in the country and himself cooks the vegetables, he puts salt in the pot twice and so makes the dish impossible. When it rains and others declare that the sky is darker than pitch, he exclaims: “How sweet it is to consider the stars!” And if he is asked, what is the mortality of the city,—how many bodies have passed through the Sacred Gates,—he replies: “Would that you and I had as many.”
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

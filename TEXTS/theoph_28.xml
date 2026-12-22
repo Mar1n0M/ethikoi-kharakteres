@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ἠθικοὶ Χαρακτῆρες — Θεόφραστος</title>
+        <author>Theophrastus</author>
+        <respStmt>
+          <resp>Digital edition prepared by</resp>
+          <name>Marino Marinović</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital edition of Theophrastus' Characters</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          Theophrastus, Characters.
+          Greek text: ΕΜΜΑΝΟΥΗΛ ΔΑΥΪΔ, 1940.
+          English translation: Charles E. Bennett and William A. Hammond, 1902. 
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="character" n="28">
+        <head>ΚΑΚΟΛΟΓΙΑΣ</head>
+        <div type="edition" xml:lang="grc">
+          <p>
+            Ἔστι δὲ ἡ κακολογία ἀγωγὴ ψυχῆς εἰς τὸ χεῖρον ἐν λόγοις, ὁ δὲ κακολόγος τοιόσδε τις, [2] οἷος ἐρωτηθείς· Ὁ δεῖνα τίς ἐστιν; &lt;εἰπεῖν&gt; οἰκονομῶν καθάπερ οἱ γενεαλογοῦντες· Πρῶτον ἀπὸ τοῦ γένους αὐτοῦ ἄρξομαι. Τούτου ὁ μὲν πατὴρ ἐξ ἀρχῆς Σωσίας ἐκαλεῖτο, ἐγένετο δὲ ἐν τοῖς στρατιώταις Σωσίστρατος, ἐπειδὴ δὲ εἰς τοὺς δημότας ἐνεγράφη, &lt;Σωσίδημος&gt;. Ἡ μέντοι μήτηρ εὐγενὴς Θρᾷττά ἐστι· καλεῖται γοῦν ἡ ψυχὴ Κρινοκόρακα· τὰς δὲ τοιαύτας φασὶν ἐν τῇ πατρίδι εὐγενεῖς εἶναι. Αὐτὸς δὲ οὗτος ὡς ἐκ τοιούτων γεγονὼς κακὸς καὶ μαστιγίας. [3] καὶ κακονοῶν δὲ πρός τινα εἰπεῖν· Ἐγὼ δήπου τὰ τοιαῦτα οἶδα, ὑπὲρ ὧν σὺ ἔπλασας πρὸς ἐμέ· κἀπὶ τούτοις διεξιών· Αὗται αἱ γυναῖκες ἐκ τῆς ὁδοῦ τοὺς παριόντας συναρπάζουσι, καὶ Οἰκία τις αὕτη τὰ σκέλη ἠρκυῖα· οὐ γὰρ οἷον λῆρός ἐστι, τὸ λεγόμενον, ἀλλ' ὥσπερ αἱ κύνες ἐν ταῖς ὁδοῖς συνέχονται, καὶ Τὸ ὅλον ἀνδρολάβοι τινές, καὶ Αὐταὶ τὴν θύραν τὴν αὔλειον ὑπακούουσι. [4] &lt;ἀ&gt;μέλει δὲ καὶ κακῶς λεγόντων ἑτέρων συνεπιλαμβάνεσθαι καὶ αὐτὸς εἴπας· Ἐγὼ δὲ τοῦτον τὸν ἄνθρωπον πλέον πάντων μεμίσηκα· καὶ γὰρ εἰδεχθής τις ἀπὸ τοῦ προσώπου ἐστίν· ἡ δὲ πονηρία, οὐδὲν ὅμοιον· σημεῖον δέ· τῇ γὰρ ἑαυτοῦ γυναικὶ τάλαντα εἰσενεγκαμένῃ προῖκα, ἐξ οὗ παιδίον αὐτῷ γεννᾷ, τρεῖς χαλκοῦς εἰς ὄψον δίδωσι καὶ τῷ ψυχρῷ λούεσθαι ἀναγκάζει τῇ τοῦ Ποσειδῶνος ἡμέρᾳ. [5] καὶ συγκαθήμενος δεινὸς περὶ τοῦ ἀναστάντος εἰπεῖν καὶ ἀρχήν γε εἰληφὼς μὴ ἀποσχέσθαι μηδὲ τοὺς οἰκείους αὐτοῦ λοιδορῆσαι. [6] καὶ πλεῖστα περὶ τῶν &lt;αὑτοῦ&gt; φίλων καὶ οἰκείων κακὰ εἰπεῖν, καὶ περὶ τῶν τετελευτηκότων, κακῶς λέγειν ἀποκαλῶν παρρησίαν καὶ δημοκρατίαν καὶ ἐλευθερίαν καὶ τῶν ἐν τῷ βίῳ ἥδιστα τοῦτο ποιῶν. [7] [Οὕτως ὁ τῆς βασκανίας ἐρεθισμὸς μανικοὺς καὶ ἐξεστηκότας ἀνθρώπους τοῖς ἤθεσι ποιεῖ.]
+          </p>
+        </div>
+        <div type="translation" xml:lang="en">
+          <p>
+            Backbiting is a disposition to vilify others. When the backbiter is asked “Who is so and so?” he begins, like the genealogists, with the man’s ancestry. “His father’s name was originally Sosias, but amongst the soldiers it became Sosistratus, and upon registration in the deme, it was again changed to Sosidemus. His mother was a Thracian,—gentle blood! you see. At any rate this jewel’s name was Krinokoraka. Women of that name are of gentle blood in Thrace, so people say! The man himself, with an ancestry like that, is a foul fellow fit for the whipping-post.” In a company where his companions are maligning a man, he of course takes up the attack and says: “For my part I hate him of all men. He is a bad character, as one may see from his face, and as for his meanness, it has no parallel and here is a proof: His wife brought him a dowry of talents of money and yet after the birth of their first child, he gave her but three pence a day for household expenses and forced her to bathe in cold water on the festival of Poseidon in midwinter.” When he is seated with a group, he loves to talk about an acquaintance who has just risen and gone, and his biting tongue does not spare even the man’s kinsfolk. Of his own relatives and friends, he says the vilest things and even maligns the dead. Backbiting is what he calls frankness of speech, democracy, and freedom; and there is nothing he enjoys so much.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
